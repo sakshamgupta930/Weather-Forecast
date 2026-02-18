@@ -7,8 +7,9 @@ A production-ready Flutter weather application that delivers live weather data, 
 ## 📸 Screenshots
 
 | Light Mode | Dark Mode |
-|---|---|
-| *(Add your light mode screenshot here)* | *(Add your dark mode screenshot here)* |
+|------------|------------|
+| <img src="https://github.com/user-attachments/assets/389c9160-cf05-4b87-9a48-106dd941c0b0" width="250"/> | <img src="https://github.com/user-attachments/assets/f2c3834e-bfe0-419e-9ecf-b919494b9199" width="250"/> |
+
 
 ---
 
